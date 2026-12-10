@@ -1,0 +1,6 @@
+{
+  "name": "Lensa Studio",
+  "description": "Aplikasi edit foto modern dengan hapus & ganti background, pas foto, pertajam foto, filter sinematik, dan otomatisasi AI Gemini (mendukung token Gemini pribadi).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
